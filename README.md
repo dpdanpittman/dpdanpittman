@@ -1,6 +1,7 @@
 <div align="center">
 
-# 🚀 Daniel Pittman 
+# 🚀 Daniel Pittman
+
 # Senior Blockchain Infrastructure Engineer
 
 ### Building the Future of Decentralized Infrastructure, One Block at a Time
@@ -18,29 +19,29 @@
 
 ## 👨‍💻 About Me
 
-Senior Blockchain Infrastructure Engineer at **[Informal Systems](https://informal.systems)** with 10+ years of production experience in:
+Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** with 10+ years of production experience in:
 
 - 🏗️ **Infrastructure Architecture**: Designing and deploying scalable blockchain infrastructure from devnet to mainnet
 - ⚡ **Validator Operations**: Running and optimizing production mainnet validators across multiple chains
 - 🔧 **DevOps Excellence**: Automating deployment, monitoring, and maintenance of distributed systems
 - 🌐 **Multi-Chain Expertise**: Deep experience with Cosmos SDK, CometBFT, EVM chains, Bitcoin, Ethereum, and Solana
-- 🤖 **AI Integration**: Leveraging LLMs and automation to enhance blockchain operations and development workflows
+- 🤖 **AI Integration**: Building tooling that makes LLM-assisted development trustworthy — adversarial review, on-chain reputation, formal verification primitives
 
 ### 🏛️ Leadership & Recognition
 
 **Appointed by Governor of Montana** to the **Blockchain and Digital Innovation Task Force** — advising on blockchain policy, regulation, and innovation strategies at the state level.
 
-> **Currently**: Taking networks from concept to production, ensuring 99.99% uptime, and pushing the boundaries of what's possible in decentralized infrastructure.
+> **Currently**: Building developer-platform infrastructure at Burnt Labs (XION) — CI/CD standardization across the org's polyrepo deployment surfaces. Shipping [Tribunal](https://tribunal.mabus.ai) (open-source methodology for trusting LLM-assisted code via adversarial multi-model review + on-chain reputation). Running personal AI/blockchain infrastructure at [mabus.ai](https://mabus.ai).
 
 ---
 
 ## 🔥 What I'm Working On
 
-- 🚀 Building production-grade infrastructure for next-generation blockchain protocols
-- 📊 Optimizing validator performance and implementing advanced monitoring solutions
-- 🔐 Hardening security for high-value mainnet validators
-- 📝 Contributing to blockchain infrastructure best practices and documentation
-- 🤝 Collaborating with protocol teams to ensure smooth mainnet launches
+- 🚀 Standardizing CI/CD deployment surfaces across Burnt's polyrepo (Cloudflare Workers, Cosmos chain workflows, infrastructure repos)
+- ⚖️ Shipping [Tribunal](https://tribunal.mabus.ai) — adversarial multi-model code review with on-chain reputation on XION
+- 🛰️ Running [mabus.ai](https://mabus.ai) — personal AI/blockchain homelab (k8s cluster, MCP server stack, Cosmos validators)
+- 🎮 Building [Cosmic Horizon](https://coho.mabus.ai) — Cosmos-themed space MMO with on-chain assets
+- 📻 Amateur radio operations (General class, CCARC member)
 
 ---
 
@@ -51,6 +52,7 @@ Senior Blockchain Infrastructure Engineer at **[Informal Systems](https://inform
 <td width="50%" valign="top">
 
 ### Blockchain Infrastructure
+
 - **Cosmos Ecosystem**: Cosmoshub, Osmosis, Celestia, Regen, Injective
 - **CometBFT + EVM**: Monad, Berachain, Namada, Babylon, XRP Ledger EVM, Lombard, Espresso
 - **Layer 1s**: Bitcoin, Ethereum, Solana
@@ -61,6 +63,7 @@ Senior Blockchain Infrastructure Engineer at **[Informal Systems](https://inform
 <td width="50%" valign="top">
 
 ### DevOps & Infrastructure
+
 - **Orchestration**: Nomad, Consul, Vault, Docker, Kubernetes
 - **Monitoring**: Zabbix, Signoz, Prometheus, Grafana
 - **CI/CD**: GitHub Actions, automated deployments
@@ -273,7 +276,7 @@ I'm always interested in connecting with fellow blockchain engineers, protocol d
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/dpdanpittman)
 [![Medium](https://img.shields.io/badge/Medium-Follow-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@danpittman_41978/)
 [![Telegram](https://img.shields.io/badge/Telegram-Message-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Qwoyn)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dan@example.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dpdanpittman@gmail.com)
 
 </div>
 
@@ -283,7 +286,7 @@ I'm always interested in connecting with fellow blockchain engineers, protocol d
 
 ### 💭 Philosophy
 
-*"In blockchain, trust is established through code, maintained through consensus, and proven through decentralization."*
+_"In blockchain, trust is established through code, maintained through consensus, and proven through decentralization."_
 
 ### ⚡ Fun Facts
 
@@ -293,12 +296,14 @@ I'm always interested in connecting with fellow blockchain engineers, protocol d
 - 📚 Constantly learning and experimenting with emerging protocols
 - 🌍 Contributing to the decentralization of the internet, one node at a time
 - 🤖 Leveraging AI to enhance DevOps and blockchain operations
+- 📻 Amateur radio General class (CCARC member, designing HF/VHF antenna systems)
+- ⚖️ Open-source: Tribunal — methodology for trusting LLM-assisted code via adversarial review + on-chain reputation
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dpdanpittman&color=00D9FF&style=for-the-badge&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/dpdanpittman?label=Followers&style=for-the-badge&color=00D9FF)](https://github.com/dpdanpittman)
 
-**Last Updated**: December 2025
+**Last Updated**: May 2026
 
 </div>
