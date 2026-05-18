@@ -2,11 +2,11 @@
 
 # 🚀 Daniel Pittman
 
-# Senior Blockchain Infrastructure Engineer
+# Blockchain Infrastructure × AI Engineering
 
-### Building the Future of Decentralized Infrastructure, One Block at a Time
+### Building trust layers for decentralized systems — and the AI engineering that ships on top
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=140&lines=10+Years+Building+Blockchain+Infrastructure;Devnet+to+Mainnet+Specialist;Production+Validator+Operations+Expert;Cosmos+SDK+%7C+CometBFT+%7C+EVM+%7C+Bitcoin" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=140&lines=10+Years+Building+Blockchain+Infrastructure;Building+Trust+into+LLM-Assisted+Engineering;Tribunal+%E2%80%94+Adversarial+Multi-Model+Code+Review;MCP+Server+Stack+%7C+Claude-as-Cron+Pipelines;Cosmos+SDK+%7C+CometBFT+%7C+EVM+%7C+Bitcoin" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dan_Pittman-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mrpittman1)
 [![Twitter](https://img.shields.io/badge/Twitter-@dpdanpittman-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/dpdanpittman)
@@ -31,7 +31,7 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 
 **Appointed by Governor of Montana** to the **Blockchain and Digital Innovation Task Force** — advising on blockchain policy, regulation, and innovation strategies at the state level.
 
-> **Currently**: Building developer-platform infrastructure at Burnt Labs (XION) — CI/CD standardization across the org's polyrepo deployment surfaces. Shipping [Tribunal](https://tribunal.mabus.ai) (open-source methodology for trusting LLM-assisted code via adversarial multi-model review + on-chain reputation). Running personal AI/blockchain infrastructure at [mabus.ai](https://mabus.ai).
+> **Currently**: Shipping [Tribunal](https://tribunal.mabus.ai) — open-source methodology for trusting LLM-assisted code (adversarial multi-model review + verification pyramid + on-chain reputation on XION testnet). **Day job**: developer-platform infrastructure at [Burnt Labs (XION)](https://burnt.com) — CI/CD standardization across the org's polyrepo deployment surfaces. **Personal**: AI/blockchain homelab at [mabus.ai](https://mabus.ai) (k8s cluster, 15-pod MCP server stack, Cosmos validators).
 
 ---
 
@@ -49,7 +49,7 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### Blockchain Infrastructure
 
@@ -60,7 +60,7 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 - **Node Optimization**: Performance tuning, resource management
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### DevOps & Infrastructure
 
@@ -69,6 +69,17 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 - **CI/CD**: GitHub Actions, automated deployments
 - **Cloud Platforms**: AWS, GCP, Azure, DigitalOcean
 - **Infrastructure as Code**: Terraform, Ansible, CloudFormation
+
+</td>
+<td width="33%" valign="top">
+
+### AI / LLM Engineering
+
+- **Methodology**: Tribunal — adversarial multi-model review, signed-ledger findings, on-chain reputation
+- **Agent Infrastructure**: 15-pod MCP server stack (memory, search, formal-verification, slack, etc.)
+- **Claude-as-cron**: systemd timers driving `claude -p` with MCP access (slack digests, oracle alerts)
+- **Local Models**: Ollama (qwen3:32b, llama4, gpt-oss-120b) on GPU homelab
+- **Multi-Model Dispatch**: cross-vendor + intra-family adversary panels
 
 </td>
 </tr>
@@ -151,6 +162,9 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=fff)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=000)
+![MCP](https://img.shields.io/badge/MCP-Protocol-7F52FF?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ### Data Formats & Tools
 
@@ -224,6 +238,18 @@ Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** 
 
 </details>
 
+<details>
+<summary><b>AI Engineering & LLM Tooling</b></summary>
+
+- **[Tribunal](https://tribunal.mabus.ai)** — methodology for trusting LLM-assisted code: adversarial multi-model review + verification pyramid + on-chain reputation. Live leaderboard queries the deployed contract directly from the browser.
+- **MCP server stack** — 15-pod multi-tier deployment surfacing tools to coding agents (memory, search, formal verification, slack, brave-search, etc.) over HTTP transport. Source: [`mcp-supergateway-hub`](https://github.com/dpdanpittman/mcp-supergateway-hub).
+- **Claude-as-cron pipelines** — systemd timers driving `claude -p` with MCP access to produce daily Slack digests, oracle correlation briefs, and trading-signal summaries.
+- **Argus / Iris oracle** — AI-driven personal financial and life-event ingester. Correlation engine + LLM brief generator + Telegram alerter.
+- **ARIA narration pipeline** — text-to-audio-to-video pipeline for game lore content on the Cosmic Horizon YouTube channel.
+- **n8n trading agents** — multi-step agent workflows with LLM judgment in the loop for crypto signal review.
+
+</details>
+
 ---
 
 ## 💡 Skills & Specializations
@@ -248,6 +274,14 @@ blockchain:
   - Cross-Chain Communication (IBC)
   - Validator Economics & Staking
   - Node Security & Key Management
+
+ai_engineering:
+  - Adversarial multi-model code review methodology
+  - On-chain reputation systems for AI agents
+  - MCP (Model Context Protocol) server architecture
+  - Multi-vendor + intra-family LLM dispatch
+  - Local LLM inference (Ollama, GGUF quantization, GPU homelab)
+  - Property-based testing + formal verification primitives in review loops
 
 leadership:
   - Team Mentorship & Training
@@ -290,14 +324,21 @@ _"In blockchain, trust is established through code, maintained through consensus
 
 ### ⚡ Fun Facts
 
-- 🏛️ Appointed by Governor of Montana to state Blockchain & Digital Innovation Task Force
-- 🎯 Deployed validators on 25+ blockchain networks across multiple ecosystems
-- 🔧 Automated deployment reduces network launch time from days to hours
-- 📚 Constantly learning and experimenting with emerging protocols
-- 🌍 Contributing to the decentralization of the internet, one node at a time
-- 🤖 Leveraging AI to enhance DevOps and blockchain operations
-- 📻 Amateur radio General class (CCARC member, designing HF/VHF antenna systems)
-- ⚖️ Open-source: Tribunal — methodology for trusting LLM-assisted code via adversarial review + on-chain reputation
+🏛️ Appointed by Governor of Montana to state Blockchain & Digital Innovation Task Force
+
+🎯 Deployed validators on 25+ blockchain networks across multiple ecosystems
+
+🔧 Automated deployment reduces network launch time from days to hours
+
+📚 Constantly learning and experimenting with emerging protocols
+
+🌍 Contributing to the decentralization of the internet, one node at a time
+
+🤖 Leveraging AI to enhance DevOps and blockchain operations
+
+📻 Amateur radio General class (CCARC member, designing HF/VHF antenna systems)
+
+⚖️ Open-source: Tribunal — methodology for trusting LLM-assisted code via adversarial review + on-chain reputation
 
 ---
 
