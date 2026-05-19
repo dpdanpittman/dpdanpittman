@@ -6,8 +6,6 @@
 
 ### Building trust layers for decentralized systems — and the AI engineering that ships on top
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=140&lines=10+Years+Building+Blockchain+Infrastructure;Building+Trust+into+LLM-Assisted+Engineering;Tribunal+%E2%80%94+Adversarial+Multi-Model+Code+Review;MCP+Server+Stack+%7C+Claude-as-Cron+Pipelines;Cosmos+SDK+%7C+CometBFT+%7C+EVM+%7C+Bitcoin" alt="Typing SVG" />
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dan_Pittman-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mrpittman1)
 [![Twitter](https://img.shields.io/badge/Twitter-@dpdanpittman-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/dpdanpittman)
 [![Medium](https://img.shields.io/badge/Medium-Dan_Pittman-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@danpittman_41978/)
