@@ -17,8 +17,6 @@
 
 ## 👨‍💻 About Me
 
-Senior DevOps / Platform Engineer at **[Burnt Labs (XION)](https://burnt.com)** with 10+ years of production experience in:
-
 - 🏗️ **Infrastructure Architecture**: Designing and deploying scalable blockchain infrastructure from devnet to mainnet
 - ⚡ **Validator Operations**: Running and optimizing production mainnet validators across multiple chains
 - 🔧 **DevOps Excellence**: Automating deployment, monitoring, and maintenance of distributed systems
